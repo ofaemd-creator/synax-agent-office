@@ -1,6 +1,6 @@
 {
   "engine_version": "6.4.0",
-  "evolution_epoch": 3695,
+  "evolution_epoch": 3697,
   "base_skills_count": 21,
   "evolved_skills": [
     {
@@ -60,25 +60,25 @@
     },
     {
       "id": "icu-waveform-kalman-denoiser",
-      "epoch": 3686,
+      "epoch": 3696,
       "title_tr": "Yoğun Bakım Dalga Formu Adaptif Kalman-Lyapunov Gürültü Bastırıcı",
       "desc_tr": "500 Hz yoğun bakım EKG ve arter basıncı dalga formlarında hareket artefaktı ve elektrokoter gürültüsünü bastıran Kalman-Lyapunov çekirdeği",
       "desc_en": "Real-time adaptive Kalman-Lyapunov state estimation suppressing motion artifacts and electrosurgical interference in 500 Hz ICU ECG and arterial pressure waveforms.",
       "agent_owner": "Agent-Lyapunov (Masa 4)",
-      "sha256": "c75e0278479f6f2aac4f429434127d2145b2a8bb68abe0e520234f04ed311f63",
+      "sha256": "a8c47e533268e054d6176fdaaf42f9ca7af3e2fab104ad11834312e4292b1827",
       "installed_path": "skills/icu-waveform-kalman-denoiser/SKILL.md",
-      "timestamp_utc": "2026-11-28 23:16:10 UTC"
+      "timestamp_utc": "2026-11-30 18:11:31 UTC"
     },
     {
       "id": "multisilicon-simd-autotuner",
-      "epoch": 3687,
+      "epoch": 3697,
       "title_tr": "Çatı-Çizgisi (Roofline) Güdümlü ARM64 NEON & AVX2 SIMD Otomatik İyileştirici",
       "desc_tr": "ARM64 NEON ve x86_64 AVX2 çekirdekleri için Roofline modeli tabanlı otomatik vektör yazmaç bloklama ve FMA zamanlayıcı",
       "desc_en": "Roofline-model-guided SIMD register blocking, FMA instruction scheduling, and cache-line alignment autotuner for ARM64 NEON and x86_64 AVX2 kernels.",
       "agent_owner": "Agent-FullStack & Silicon (Masa 8)",
-      "sha256": "3752d201948e6933ac8a25170cc7ade5c8a93d342fe21ffd3c4f4c3457873ab5",
+      "sha256": "f0cfba6019eb86b06ae7282f777185cae575060703f14ded7e3e51839f4d10cc",
       "installed_path": "skills/multisilicon-simd-autotuner/SKILL.md",
-      "timestamp_utc": "2026-11-28 23:16:11 UTC"
+      "timestamp_utc": "2026-11-30 18:11:33 UTC"
     },
     {
       "id": "network-meta-analysis-grade",
@@ -115,60 +115,6 @@
     }
   ],
   "history": [
-    {
-      "epoch": 3646,
-      "timestamp_utc": "2026-11-23 21:11:37 UTC",
-      "synthesized_skill": {
-        "id": "icu-waveform-kalman-denoiser",
-        "epoch": 3646,
-        "title_tr": "Yoğun Bakım Dalga Formu Adaptif Kalman-Lyapunov Gürültü Bastırıcı",
-        "desc_tr": "500 Hz yoğun bakım EKG ve arter basıncı dalga formlarında hareket artefaktı ve elektrokoter gürültüsünü bastıran Kalman-Lyapunov çekirdeği",
-        "desc_en": "Real-time adaptive Kalman-Lyapunov state estimation suppressing motion artifacts and electrosurgical interference in 500 Hz ICU ECG and arterial pressure waveforms.",
-        "agent_owner": "Agent-Lyapunov (Masa 4)",
-        "sha256": "a76a751a99f3e7a9f8de03807bf4ac5832f0bf29a328ef70dda9edd3e68ba0c4",
-        "installed_path": "skills/icu-waveform-kalman-denoiser/SKILL.md",
-        "timestamp_utc": "2026-11-23 21:11:37 UTC"
-      },
-      "verification_gate": {
-        "passed": true,
-        "lyapunov_verified": true,
-        "dersimonian_laird_verified": true,
-        "security_sanitizer_verified": true
-      },
-      "total_installed_skills": 45,
-      "website_improvements": [
-        "Epoch #3646: Yeni otonom beceri `icu-waveform-kalman-denoiser` (Yoğun Bakım Dalga Formu Adaptif Kalman-Lyapunov Gürültü Bastırıcı) sentezlendi ve doğrulandı.",
-        "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
-        "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
-      ]
-    },
-    {
-      "epoch": 3647,
-      "timestamp_utc": "2026-11-23 21:11:44 UTC",
-      "synthesized_skill": {
-        "id": "multisilicon-simd-autotuner",
-        "epoch": 3647,
-        "title_tr": "Çatı-Çizgisi (Roofline) Güdümlü ARM64 NEON & AVX2 SIMD Otomatik İyileştirici",
-        "desc_tr": "ARM64 NEON ve x86_64 AVX2 çekirdekleri için Roofline modeli tabanlı otomatik vektör yazmaç bloklama ve FMA zamanlayıcı",
-        "desc_en": "Roofline-model-guided SIMD register blocking, FMA instruction scheduling, and cache-line alignment autotuner for ARM64 NEON and x86_64 AVX2 kernels.",
-        "agent_owner": "Agent-FullStack & Silicon (Masa 8)",
-        "sha256": "5ad0148490d976d950d7471f07e68a80ccae9aeecd499ed7bcc8c5a928691d96",
-        "installed_path": "skills/multisilicon-simd-autotuner/SKILL.md",
-        "timestamp_utc": "2026-11-23 21:11:44 UTC"
-      },
-      "verification_gate": {
-        "passed": true,
-        "lyapunov_verified": true,
-        "dersimonian_laird_verified": true,
-        "security_sanitizer_verified": true
-      },
-      "total_installed_skills": 45,
-      "website_improvements": [
-        "Epoch #3647: Yeni otonom beceri `multisilicon-simd-autotuner` (Çatı-Çizgisi (Roofline) Güdümlü ARM64 NEON & AVX2 SIMD Otomatik İyileştirici) sentezlendi ve doğrulandı.",
-        "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
-        "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
-      ]
-    },
     {
       "epoch": 3648,
       "timestamp_utc": "2026-11-23 21:11:46 UTC",
@@ -1464,8 +1410,62 @@
         "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
         "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
       ]
+    },
+    {
+      "epoch": 3696,
+      "timestamp_utc": "2026-11-30 18:11:31 UTC",
+      "synthesized_skill": {
+        "id": "icu-waveform-kalman-denoiser",
+        "epoch": 3696,
+        "title_tr": "Yoğun Bakım Dalga Formu Adaptif Kalman-Lyapunov Gürültü Bastırıcı",
+        "desc_tr": "500 Hz yoğun bakım EKG ve arter basıncı dalga formlarında hareket artefaktı ve elektrokoter gürültüsünü bastıran Kalman-Lyapunov çekirdeği",
+        "desc_en": "Real-time adaptive Kalman-Lyapunov state estimation suppressing motion artifacts and electrosurgical interference in 500 Hz ICU ECG and arterial pressure waveforms.",
+        "agent_owner": "Agent-Lyapunov (Masa 4)",
+        "sha256": "a8c47e533268e054d6176fdaaf42f9ca7af3e2fab104ad11834312e4292b1827",
+        "installed_path": "skills/icu-waveform-kalman-denoiser/SKILL.md",
+        "timestamp_utc": "2026-11-30 18:11:31 UTC"
+      },
+      "verification_gate": {
+        "passed": true,
+        "lyapunov_verified": true,
+        "dersimonian_laird_verified": true,
+        "security_sanitizer_verified": true
+      },
+      "total_installed_skills": 45,
+      "website_improvements": [
+        "Epoch #3696: Yeni otonom beceri `icu-waveform-kalman-denoiser` (Yoğun Bakım Dalga Formu Adaptif Kalman-Lyapunov Gürültü Bastırıcı) sentezlendi ve doğrulandı.",
+        "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
+        "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
+      ]
+    },
+    {
+      "epoch": 3697,
+      "timestamp_utc": "2026-11-30 18:11:33 UTC",
+      "synthesized_skill": {
+        "id": "multisilicon-simd-autotuner",
+        "epoch": 3697,
+        "title_tr": "Çatı-Çizgisi (Roofline) Güdümlü ARM64 NEON & AVX2 SIMD Otomatik İyileştirici",
+        "desc_tr": "ARM64 NEON ve x86_64 AVX2 çekirdekleri için Roofline modeli tabanlı otomatik vektör yazmaç bloklama ve FMA zamanlayıcı",
+        "desc_en": "Roofline-model-guided SIMD register blocking, FMA instruction scheduling, and cache-line alignment autotuner for ARM64 NEON and x86_64 AVX2 kernels.",
+        "agent_owner": "Agent-FullStack & Silicon (Masa 8)",
+        "sha256": "f0cfba6019eb86b06ae7282f777185cae575060703f14ded7e3e51839f4d10cc",
+        "installed_path": "skills/multisilicon-simd-autotuner/SKILL.md",
+        "timestamp_utc": "2026-11-30 18:11:33 UTC"
+      },
+      "verification_gate": {
+        "passed": true,
+        "lyapunov_verified": true,
+        "dersimonian_laird_verified": true,
+        "security_sanitizer_verified": true
+      },
+      "total_installed_skills": 45,
+      "website_improvements": [
+        "Epoch #3697: Yeni otonom beceri `multisilicon-simd-autotuner` (Çatı-Çizgisi (Roofline) Güdümlü ARM64 NEON & AVX2 SIMD Otomatik İyileştirici) sentezlendi ve doğrulandı.",
+        "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
+        "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
+      ]
     }
   ],
   "total_installed_skills": 45,
-  "last_updated_utc": "2026-11-30 05:52:33 UTC"
+  "last_updated_utc": "2026-11-30 18:11:33 UTC"
 }
