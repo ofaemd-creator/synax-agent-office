@@ -1,19 +1,19 @@
 {
   "status": "AUTONOMOUS_EVOLUTION_ACTIVE",
   "engine_version": "6.4.0",
-  "evolution_epoch": 3703,
+  "evolution_epoch": 3705,
   "total_installed_skills": 45,
-  "last_updated_utc": "2026-12-03 19:16:43 UTC",
+  "last_updated_utc": "2026-12-04 12:41:39 UTC",
   "latest_evolved_skill": {
-    "id": "diagnostic-roc-delong-audit",
-    "epoch": 3703,
-    "title_tr": "Tanısal Doğruluk, ROC/AUC, DeLong Testi & STARD 2015 Denetimi",
-    "desc_tr": "STARD 2015 uyumlu tanısal doğruluk, ROC/AUC, DeLong testi, duyarlılık/özgüllük ve olabilirlik oranları (LR+/LR-) analizi",
-    "desc_en": "Diagnostic accuracy evaluation compliant with STARD 2015: ROC-AUC confidence intervals, DeLong pairwise AUC comparison, Youden J index, Fagan nomogram, and likelihood ratios (LR+/LR-).",
-    "agent_owner": "Agent-Scholar & Agent-Biostat",
-    "sha256": "7dc305472c795e126e28c41a0a8b19d6f23b0ab7ca5e8a66547e1dc9d5c361bf",
-    "installed_path": "skills/diagnostic-roc-delong-audit/SKILL.md",
-    "timestamp_utc": "2026-12-03 19:16:43 UTC"
+    "id": "equator-consort-ai-extension",
+    "epoch": 3705,
+    "title_tr": "CONSORT-AI & SPIRIT-AI Klinik Yapay Zeka Araştırma Protokol Denetçisi",
+    "desc_tr": "Klinik yapay zeka çalışmalarının CONSORT-AI ve SPIRIT-AI uluslararası protokol standartlarına tam uyum denetimi",
+    "desc_en": "Audits clinical artificial intelligence trial protocols and reports against CONSORT-AI and SPIRIT-AI extensions (human-AI interaction, input data handling, error failure modes).",
+    "agent_owner": "Agent-Peer-Reviewer",
+    "sha256": "c5a61501a6e0d9676d56ad3edc57f5c67d361fa74ecea50847b3d7601a75c039",
+    "installed_path": "skills/equator-consort-ai-extension/SKILL.md",
+    "timestamp_utc": "2026-12-04 12:41:39 UTC"
   },
   "evolved_skills": [
     {
@@ -51,25 +51,25 @@
     },
     {
       "id": "clinical-trial-power-simulator",
-      "epoch": 3694,
+      "epoch": 3704,
       "title_tr": "Klinik Araştırma Örneklem Büyüklüğü & Monte Carlo Güç Simülatörü",
       "desc_tr": "Klinik araştırmalarda a-priori örneklem büyüklüğü, ardışık alfa-harcama sınırları ve Monte Carlo istatistiksel güç simülasyonu",
       "desc_en": "A-priori and adaptive clinical trial sample size calculation, O'Brien-Fleming alpha-spending sequential boundaries, and Monte Carlo power (1 - beta) simulation.",
       "agent_owner": "Agent-Biostat (Masa 3)",
-      "sha256": "bd2fe77994768a1c2897fe37e6442a09a8db054309354a994e5b38feb866816b",
+      "sha256": "873738a315429d281a0dc11ebe6a83cf7b2417e3f88b02cdce0e8e5f1878381d",
       "installed_path": "skills/clinical-trial-power-simulator/SKILL.md",
-      "timestamp_utc": "2026-11-30 05:52:32 UTC"
+      "timestamp_utc": "2026-12-04 12:41:37 UTC"
     },
     {
       "id": "equator-consort-ai-extension",
-      "epoch": 3695,
+      "epoch": 3705,
       "title_tr": "CONSORT-AI & SPIRIT-AI Klinik Yapay Zeka Araştırma Protokol Denetçisi",
       "desc_tr": "Klinik yapay zeka çalışmalarının CONSORT-AI ve SPIRIT-AI uluslararası protokol standartlarına tam uyum denetimi",
       "desc_en": "Audits clinical artificial intelligence trial protocols and reports against CONSORT-AI and SPIRIT-AI extensions (human-AI interaction, input data handling, error failure modes).",
       "agent_owner": "Agent-Peer-Reviewer",
-      "sha256": "1a38b6ae7f422bc5e488635ad7185e4f59b382f67a04aeed220374f5a66baf86",
+      "sha256": "c5a61501a6e0d9676d56ad3edc57f5c67d361fa74ecea50847b3d7601a75c039",
       "installed_path": "skills/equator-consort-ai-extension/SKILL.md",
-      "timestamp_utc": "2026-11-30 05:52:33 UTC"
+      "timestamp_utc": "2026-12-04 12:41:39 UTC"
     },
     {
       "id": "icu-waveform-kalman-denoiser",
@@ -128,7 +128,7 @@
     }
   ],
   "recent_website_improvements": [
-    "Epoch #3703: Yeni otonom beceri `diagnostic-roc-delong-audit` (Tanısal Doğruluk, ROC/AUC, DeLong Testi & STARD 2015 Denetimi) sentezlendi ve doğrulandı.",
+    "Epoch #3705: Yeni otonom beceri `equator-consort-ai-extension` (CONSORT-AI & SPIRIT-AI Klinik Yapay Zeka Araştırma Protokol Denetçisi) sentezlendi ve doğrulandı.",
     "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
     "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
   ],
