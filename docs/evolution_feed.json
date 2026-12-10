@@ -1,31 +1,31 @@
 {
   "status": "AUTONOMOUS_EVOLUTION_ACTIVE",
   "engine_version": "6.4.0",
-  "evolution_epoch": 3729,
+  "evolution_epoch": 3731,
   "total_installed_skills": 45,
-  "last_updated_utc": "2026-12-10 02:16:00 UTC",
+  "last_updated_utc": "2026-12-10 21:53:26 UTC",
   "latest_evolved_skill": {
-    "id": "individual-participant-data-ipd",
-    "epoch": 3729,
-    "title_tr": "Bireysel Hasta Verisi (IPD) Meta-Analizi & Alt-Grup Etkileşim Modeli",
-    "desc_tr": "PRISMA-IPD uyumlu tek ve iki aşamalı Bireysel Hasta Verisi meta-analizi ve karma etkili alt-grup etkileşim modellemesi",
-    "desc_en": "PRISMA-IPD compliant one-stage and two-stage Individual Participant Data meta-analysis with mixed-effects treatment-by-covariate interaction modeling.",
+    "id": "bayesian-meta-regression",
+    "epoch": 3731,
+    "title_tr": "Hiyerarşik Bayesyen Meta-Regresyon & Önsel Duyarlılık Analizi",
+    "desc_tr": "Hiyerarşik Bayesyen rastgele etkiler meta-analizi, yarı-Cauchy önsel dağılım duyarlılığı ve ortak değişken meta-regresyonu",
+    "desc_en": "Hierarchical Bayesian random-effects meta-analysis, weakly informative half-Cauchy priors for tau, and meta-regression covariate modeling.",
     "agent_owner": "Agent-Biostat (Masa 3)",
-    "sha256": "81a74218526b15cc35347e4aefd999d7c755efd35900fd6f34f91db5d7b93401",
-    "installed_path": "skills/individual-participant-data-ipd/SKILL.md",
-    "timestamp_utc": "2026-12-10 02:16:00 UTC"
+    "sha256": "b4d9384316600f2e47cea186d37fd34ebc0c9b9e3f2f6e598a965fdbe01145f6",
+    "installed_path": "skills/bayesian-meta-regression/SKILL.md",
+    "timestamp_utc": "2026-12-10 21:53:26 UTC"
   },
   "evolved_skills": [
     {
       "id": "bayesian-meta-regression",
-      "epoch": 3721,
+      "epoch": 3731,
       "title_tr": "Hiyerarşik Bayesyen Meta-Regresyon & Önsel Duyarlılık Analizi",
       "desc_tr": "Hiyerarşik Bayesyen rastgele etkiler meta-analizi, yarı-Cauchy önsel dağılım duyarlılığı ve ortak değişken meta-regresyonu",
       "desc_en": "Hierarchical Bayesian random-effects meta-analysis, weakly informative half-Cauchy priors for tau, and meta-regression covariate modeling.",
       "agent_owner": "Agent-Biostat (Masa 3)",
-      "sha256": "fb72fc7931afaf80cc89827adab9717074ece3a201c9a20ceef52e529c832f84",
+      "sha256": "b4d9384316600f2e47cea186d37fd34ebc0c9b9e3f2f6e598a965fdbe01145f6",
       "installed_path": "skills/bayesian-meta-regression/SKILL.md",
-      "timestamp_utc": "2026-12-07 18:17:55 UTC"
+      "timestamp_utc": "2026-12-10 21:53:26 UTC"
     },
     {
       "id": "survival-kaplan-meier-cox",
@@ -117,18 +117,18 @@
     },
     {
       "id": "propensity-score-causal-matching",
-      "epoch": 3720,
+      "epoch": 3730,
       "title_tr": "Eğilim Skoru Eşleştirme (PSM) & Ters Olasılık Ağırlıklandırma (IPTW)",
       "desc_tr": "Gözlemsel çalışmalarda Eğilim Skoru Eşleştirme (PSM), IPTW ağırlıklandırma, SMD denge kontrolü ve E-değeri nedensellik analizi",
       "desc_en": "Observational causal inference via Propensity Score Matching (PSM), Inverse Probability of Treatment Weighting (IPTW), standardized mean difference (SMD < 0.10) balance diagnostics, and E-value sensitivity.",
       "agent_owner": "Agent-Critical-Thinking & Agent-Biostat",
-      "sha256": "94b27d7185c7ea48851c78fb4ab5aca81bad5558dea3bec7b1383980cefd783a",
+      "sha256": "db6a0b13a6e825c2d1571dd6ee5cd27331b9f840ddff1a3e4817f371d5479635",
       "installed_path": "skills/propensity-score-causal-matching/SKILL.md",
-      "timestamp_utc": "2026-12-07 18:17:52 UTC"
+      "timestamp_utc": "2026-12-10 21:53:24 UTC"
     }
   ],
   "recent_website_improvements": [
-    "Epoch #3729: Yeni otonom beceri `individual-participant-data-ipd` (Bireysel Hasta Verisi (IPD) Meta-Analizi & Alt-Grup Etkileşim Modeli) sentezlendi ve doğrulandı.",
+    "Epoch #3731: Yeni otonom beceri `bayesian-meta-regression` (Hiyerarşik Bayesyen Meta-Regresyon & Önsel Duyarlılık Analizi) sentezlendi ve doğrulandı.",
     "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
     "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
   ],
