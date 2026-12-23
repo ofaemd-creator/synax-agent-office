@@ -1,19 +1,19 @@
 {
   "status": "AUTONOMOUS_EVOLUTION_ACTIVE",
   "engine_version": "6.4.0",
-  "evolution_epoch": 3791,
+  "evolution_epoch": 3793,
   "total_installed_skills": 45,
-  "last_updated_utc": "2026-12-23 13:00:18 UTC",
+  "last_updated_utc": "2026-12-23 22:30:27 UTC",
   "latest_evolved_skill": {
-    "id": "bayesian-meta-regression",
-    "epoch": 3791,
-    "title_tr": "Hiyerarşik Bayesyen Meta-Regresyon & Önsel Duyarlılık Analizi",
-    "desc_tr": "Hiyerarşik Bayesyen rastgele etkiler meta-analizi, yarı-Cauchy önsel dağılım duyarlılığı ve ortak değişken meta-regresyonu",
-    "desc_en": "Hierarchical Bayesian random-effects meta-analysis, weakly informative half-Cauchy priors for tau, and meta-regression covariate modeling.",
-    "agent_owner": "Agent-Biostat (Masa 3)",
-    "sha256": "25a7e53a4a3ea473cf0efea2a591a089a30553b478cc4aefcf0c08fa2ab2367b",
-    "installed_path": "skills/bayesian-meta-regression/SKILL.md",
-    "timestamp_utc": "2026-12-23 13:00:18 UTC"
+    "id": "diagnostic-roc-delong-audit",
+    "epoch": 3793,
+    "title_tr": "Tanısal Doğruluk, ROC/AUC, DeLong Testi & STARD 2015 Denetimi",
+    "desc_tr": "STARD 2015 uyumlu tanısal doğruluk, ROC/AUC, DeLong testi, duyarlılık/özgüllük ve olabilirlik oranları (LR+/LR-) analizi",
+    "desc_en": "Diagnostic accuracy evaluation compliant with STARD 2015: ROC-AUC confidence intervals, DeLong pairwise AUC comparison, Youden J index, Fagan nomogram, and likelihood ratios (LR+/LR-).",
+    "agent_owner": "Agent-Scholar & Agent-Biostat",
+    "sha256": "60d3a126e367d735481710d6c27b22414219eb4f502cf912fd94960fd15468de",
+    "installed_path": "skills/diagnostic-roc-delong-audit/SKILL.md",
+    "timestamp_utc": "2026-12-23 22:30:27 UTC"
   },
   "evolved_skills": [
     {
@@ -29,25 +29,25 @@
     },
     {
       "id": "survival-kaplan-meier-cox",
-      "epoch": 3782,
+      "epoch": 3792,
       "title_tr": "Sağkalım Analizi (Kaplan-Meier, Log-Rank & Cox Orantılı Tehlikeler)",
       "desc_tr": "Kaplan-Meier sağkalım eğrileri, Log-Rank testi, Cox Hazard Ratio (%95 GA) ve orantılı tehlikeler varsayımı denetimi",
       "desc_en": "Time-to-event survival analysis, Kaplan-Meier curves, log-rank hypothesis testing, Hazard Ratios (HR with 95% CI), andSchoenfeld residuals proportional hazards audit.",
       "agent_owner": "Agent-Biostat (Masa 3)",
-      "sha256": "8102eb66bd3d1a68a5c0f868af434003d370c34860713fd1bef87a124c0f1676",
+      "sha256": "e5251c25ae2a2d09c4e0e0398666eff304ced4a4cac613b8fcd4b99870e071e3",
       "installed_path": "skills/survival-kaplan-meier-cox/SKILL.md",
-      "timestamp_utc": "2026-12-21 23:59:00 UTC"
+      "timestamp_utc": "2026-12-23 22:30:25 UTC"
     },
     {
       "id": "diagnostic-roc-delong-audit",
-      "epoch": 3783,
+      "epoch": 3793,
       "title_tr": "Tanısal Doğruluk, ROC/AUC, DeLong Testi & STARD 2015 Denetimi",
       "desc_tr": "STARD 2015 uyumlu tanısal doğruluk, ROC/AUC, DeLong testi, duyarlılık/özgüllük ve olabilirlik oranları (LR+/LR-) analizi",
       "desc_en": "Diagnostic accuracy evaluation compliant with STARD 2015: ROC-AUC confidence intervals, DeLong pairwise AUC comparison, Youden J index, Fagan nomogram, and likelihood ratios (LR+/LR-).",
       "agent_owner": "Agent-Scholar & Agent-Biostat",
-      "sha256": "3aa338e4d9417a46fa664a6d1520487faa8c3889901d921d91ca911cdd52d4cb",
+      "sha256": "60d3a126e367d735481710d6c27b22414219eb4f502cf912fd94960fd15468de",
       "installed_path": "skills/diagnostic-roc-delong-audit/SKILL.md",
-      "timestamp_utc": "2026-12-21 23:59:02 UTC"
+      "timestamp_utc": "2026-12-23 22:30:27 UTC"
     },
     {
       "id": "clinical-trial-power-simulator",
@@ -128,7 +128,7 @@
     }
   ],
   "recent_website_improvements": [
-    "Epoch #3791: Yeni otonom beceri `bayesian-meta-regression` (Hiyerarşik Bayesyen Meta-Regresyon & Önsel Duyarlılık Analizi) sentezlendi ve doğrulandı.",
+    "Epoch #3793: Yeni otonom beceri `diagnostic-roc-delong-audit` (Tanısal Doğruluk, ROC/AUC, DeLong Testi & STARD 2015 Denetimi) sentezlendi ve doğrulandı.",
     "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
     "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
   ],
