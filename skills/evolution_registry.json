@@ -1,18 +1,18 @@
 {
   "engine_version": "6.4.0",
-  "evolution_epoch": 3809,
+  "evolution_epoch": 3811,
   "base_skills_count": 21,
   "evolved_skills": [
     {
       "id": "bayesian-meta-regression",
-      "epoch": 3801,
+      "epoch": 3811,
       "title_tr": "Hiyerarşik Bayesyen Meta-Regresyon & Önsel Duyarlılık Analizi",
       "desc_tr": "Hiyerarşik Bayesyen rastgele etkiler meta-analizi, yarı-Cauchy önsel dağılım duyarlılığı ve ortak değişken meta-regresyonu",
       "desc_en": "Hierarchical Bayesian random-effects meta-analysis, weakly informative half-Cauchy priors for tau, and meta-regression covariate modeling.",
       "agent_owner": "Agent-Biostat (Masa 3)",
-      "sha256": "5dbc2f702ea0d0ad0f87408416278395af28ff2cfff4231d45fed61b438ed475",
+      "sha256": "9426fb5773ce11469e2b99130aee5b001df5406f55f9be5843ac347ef6c7d241",
       "installed_path": "skills/bayesian-meta-regression/SKILL.md",
-      "timestamp_utc": "2026-12-25 04:24:01 UTC"
+      "timestamp_utc": "2026-12-26 21:19:36 UTC"
     },
     {
       "id": "survival-kaplan-meier-cox",
@@ -104,71 +104,17 @@
     },
     {
       "id": "propensity-score-causal-matching",
-      "epoch": 3800,
+      "epoch": 3810,
       "title_tr": "Eğilim Skoru Eşleştirme (PSM) & Ters Olasılık Ağırlıklandırma (IPTW)",
       "desc_tr": "Gözlemsel çalışmalarda Eğilim Skoru Eşleştirme (PSM), IPTW ağırlıklandırma, SMD denge kontrolü ve E-değeri nedensellik analizi",
       "desc_en": "Observational causal inference via Propensity Score Matching (PSM), Inverse Probability of Treatment Weighting (IPTW), standardized mean difference (SMD < 0.10) balance diagnostics, and E-value sensitivity.",
       "agent_owner": "Agent-Critical-Thinking & Agent-Biostat",
-      "sha256": "d28b05a13ab601cf00f77500f7e159e806f27a6a3f1a5311e0218868e36b29f5",
+      "sha256": "6c43af6ecd867752a3d80419fb52d08eea36c259d39573f678107059637f239e",
       "installed_path": "skills/propensity-score-causal-matching/SKILL.md",
-      "timestamp_utc": "2026-12-25 04:23:59 UTC"
+      "timestamp_utc": "2026-12-26 21:19:34 UTC"
     }
   ],
   "history": [
-    {
-      "epoch": 3760,
-      "timestamp_utc": "2026-12-18 21:31:55 UTC",
-      "synthesized_skill": {
-        "id": "propensity-score-causal-matching",
-        "epoch": 3760,
-        "title_tr": "Eğilim Skoru Eşleştirme (PSM) & Ters Olasılık Ağırlıklandırma (IPTW)",
-        "desc_tr": "Gözlemsel çalışmalarda Eğilim Skoru Eşleştirme (PSM), IPTW ağırlıklandırma, SMD denge kontrolü ve E-değeri nedensellik analizi",
-        "desc_en": "Observational causal inference via Propensity Score Matching (PSM), Inverse Probability of Treatment Weighting (IPTW), standardized mean difference (SMD < 0.10) balance diagnostics, and E-value sensitivity.",
-        "agent_owner": "Agent-Critical-Thinking & Agent-Biostat",
-        "sha256": "68ab983fea1f2c824dbdcd9edd48b111c0a03ce58429534e8a214932dc8dd10e",
-        "installed_path": "skills/propensity-score-causal-matching/SKILL.md",
-        "timestamp_utc": "2026-12-18 21:31:55 UTC"
-      },
-      "verification_gate": {
-        "passed": true,
-        "lyapunov_verified": true,
-        "dersimonian_laird_verified": true,
-        "security_sanitizer_verified": true
-      },
-      "total_installed_skills": 45,
-      "website_improvements": [
-        "Epoch #3760: Yeni otonom beceri `propensity-score-causal-matching` (Eğilim Skoru Eşleştirme (PSM) & Ters Olasılık Ağırlıklandırma (IPTW)) sentezlendi ve doğrulandı.",
-        "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
-        "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
-      ]
-    },
-    {
-      "epoch": 3761,
-      "timestamp_utc": "2026-12-18 21:31:58 UTC",
-      "synthesized_skill": {
-        "id": "bayesian-meta-regression",
-        "epoch": 3761,
-        "title_tr": "Hiyerarşik Bayesyen Meta-Regresyon & Önsel Duyarlılık Analizi",
-        "desc_tr": "Hiyerarşik Bayesyen rastgele etkiler meta-analizi, yarı-Cauchy önsel dağılım duyarlılığı ve ortak değişken meta-regresyonu",
-        "desc_en": "Hierarchical Bayesian random-effects meta-analysis, weakly informative half-Cauchy priors for tau, and meta-regression covariate modeling.",
-        "agent_owner": "Agent-Biostat (Masa 3)",
-        "sha256": "a430492dc6985f8a0fc4c97549fe343bf50b71dcec3d01fb6a05294a5b33b5e3",
-        "installed_path": "skills/bayesian-meta-regression/SKILL.md",
-        "timestamp_utc": "2026-12-18 21:31:58 UTC"
-      },
-      "verification_gate": {
-        "passed": true,
-        "lyapunov_verified": true,
-        "dersimonian_laird_verified": true,
-        "security_sanitizer_verified": true
-      },
-      "total_installed_skills": 45,
-      "website_improvements": [
-        "Epoch #3761: Yeni otonom beceri `bayesian-meta-regression` (Hiyerarşik Bayesyen Meta-Regresyon & Önsel Duyarlılık Analizi) sentezlendi ve doğrulandı.",
-        "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
-        "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
-      ]
-    },
     {
       "epoch": 3762,
       "timestamp_utc": "2026-12-19 03:40:33 UTC",
@@ -1464,8 +1410,62 @@
         "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
         "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
       ]
+    },
+    {
+      "epoch": 3810,
+      "timestamp_utc": "2026-12-26 21:19:34 UTC",
+      "synthesized_skill": {
+        "id": "propensity-score-causal-matching",
+        "epoch": 3810,
+        "title_tr": "Eğilim Skoru Eşleştirme (PSM) & Ters Olasılık Ağırlıklandırma (IPTW)",
+        "desc_tr": "Gözlemsel çalışmalarda Eğilim Skoru Eşleştirme (PSM), IPTW ağırlıklandırma, SMD denge kontrolü ve E-değeri nedensellik analizi",
+        "desc_en": "Observational causal inference via Propensity Score Matching (PSM), Inverse Probability of Treatment Weighting (IPTW), standardized mean difference (SMD < 0.10) balance diagnostics, and E-value sensitivity.",
+        "agent_owner": "Agent-Critical-Thinking & Agent-Biostat",
+        "sha256": "6c43af6ecd867752a3d80419fb52d08eea36c259d39573f678107059637f239e",
+        "installed_path": "skills/propensity-score-causal-matching/SKILL.md",
+        "timestamp_utc": "2026-12-26 21:19:34 UTC"
+      },
+      "verification_gate": {
+        "passed": true,
+        "lyapunov_verified": true,
+        "dersimonian_laird_verified": true,
+        "security_sanitizer_verified": true
+      },
+      "total_installed_skills": 45,
+      "website_improvements": [
+        "Epoch #3810: Yeni otonom beceri `propensity-score-causal-matching` (Eğilim Skoru Eşleştirme (PSM) & Ters Olasılık Ağırlıklandırma (IPTW)) sentezlendi ve doğrulandı.",
+        "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
+        "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
+      ]
+    },
+    {
+      "epoch": 3811,
+      "timestamp_utc": "2026-12-26 21:19:36 UTC",
+      "synthesized_skill": {
+        "id": "bayesian-meta-regression",
+        "epoch": 3811,
+        "title_tr": "Hiyerarşik Bayesyen Meta-Regresyon & Önsel Duyarlılık Analizi",
+        "desc_tr": "Hiyerarşik Bayesyen rastgele etkiler meta-analizi, yarı-Cauchy önsel dağılım duyarlılığı ve ortak değişken meta-regresyonu",
+        "desc_en": "Hierarchical Bayesian random-effects meta-analysis, weakly informative half-Cauchy priors for tau, and meta-regression covariate modeling.",
+        "agent_owner": "Agent-Biostat (Masa 3)",
+        "sha256": "9426fb5773ce11469e2b99130aee5b001df5406f55f9be5843ac347ef6c7d241",
+        "installed_path": "skills/bayesian-meta-regression/SKILL.md",
+        "timestamp_utc": "2026-12-26 21:19:36 UTC"
+      },
+      "verification_gate": {
+        "passed": true,
+        "lyapunov_verified": true,
+        "dersimonian_laird_verified": true,
+        "security_sanitizer_verified": true
+      },
+      "total_installed_skills": 45,
+      "website_improvements": [
+        "Epoch #3811: Yeni otonom beceri `bayesian-meta-regression` (Hiyerarşik Bayesyen Meta-Regresyon & Önsel Duyarlılık Analizi) sentezlendi ve doğrulandı.",
+        "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
+        "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
+      ]
     }
   ],
   "total_installed_skills": 45,
-  "last_updated_utc": "2026-12-26 12:20:25 UTC"
+  "last_updated_utc": "2026-12-26 21:19:36 UTC"
 }
