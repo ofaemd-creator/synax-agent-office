@@ -1,19 +1,19 @@
 {
   "status": "AUTONOMOUS_EVOLUTION_ACTIVE",
   "engine_version": "6.4.0",
-  "evolution_epoch": 3837,
+  "evolution_epoch": 3839,
   "total_installed_skills": 45,
-  "last_updated_utc": "2026-12-31 13:49:20 UTC",
+  "last_updated_utc": "2026-12-31 23:05:19 UTC",
   "latest_evolved_skill": {
-    "id": "multisilicon-simd-autotuner",
-    "epoch": 3837,
-    "title_tr": "Çatı-Çizgisi (Roofline) Güdümlü ARM64 NEON & AVX2 SIMD Otomatik İyileştirici",
-    "desc_tr": "ARM64 NEON ve x86_64 AVX2 çekirdekleri için Roofline modeli tabanlı otomatik vektör yazmaç bloklama ve FMA zamanlayıcı",
-    "desc_en": "Roofline-model-guided SIMD register blocking, FMA instruction scheduling, and cache-line alignment autotuner for ARM64 NEON and x86_64 AVX2 kernels.",
-    "agent_owner": "Agent-FullStack & Silicon (Masa 8)",
-    "sha256": "d462b5481c78f024a85d8405da429d65f89814d749b72609dbb56c2c48e6c2d5",
-    "installed_path": "skills/multisilicon-simd-autotuner/SKILL.md",
-    "timestamp_utc": "2026-12-31 13:49:20 UTC"
+    "id": "individual-participant-data-ipd",
+    "epoch": 3839,
+    "title_tr": "Bireysel Hasta Verisi (IPD) Meta-Analizi & Alt-Grup Etkileşim Modeli",
+    "desc_tr": "PRISMA-IPD uyumlu tek ve iki aşamalı Bireysel Hasta Verisi meta-analizi ve karma etkili alt-grup etkileşim modellemesi",
+    "desc_en": "PRISMA-IPD compliant one-stage and two-stage Individual Participant Data meta-analysis with mixed-effects treatment-by-covariate interaction modeling.",
+    "agent_owner": "Agent-Biostat (Masa 3)",
+    "sha256": "82e057c2e8c9a97e484310a5962702b31f728a22c549b5a36176206994c402fb",
+    "installed_path": "skills/individual-participant-data-ipd/SKILL.md",
+    "timestamp_utc": "2026-12-31 23:05:19 UTC"
   },
   "evolved_skills": [
     {
@@ -95,25 +95,25 @@
     },
     {
       "id": "network-meta-analysis-grade",
-      "epoch": 3828,
+      "epoch": 3838,
       "title_tr": "Ağ Meta-Analizi (Network Meta-Analysis), SUCRA Sıralaması & CINeMA/GRADE",
       "desc_tr": "Çoklu tedavi karşılaştırmalı Ağ Meta-Analizi (NMA), tutarsızlık (node-splitting) kontrolü ve SUCRA tedavi başarı sıralaması",
       "desc_en": "Frequentist and Bayesian Network Meta-Analysis (NMA), node-splitting inconsistency checks, SUCRA treatment ranking probabilities, and CINeMA/GRADE certainty evaluation.",
       "agent_owner": "Agent-Biostat & Agent-Scholar",
-      "sha256": "e7568d2d9c53d3b44a731812fb36322bc59b8c6426ccf6b7ffe945a8213faa3b",
+      "sha256": "065b1016517ee371da0fa0a6bbd150e1834effff4f68b2c2d680997beed296bf",
       "installed_path": "skills/network-meta-analysis-grade/SKILL.md",
-      "timestamp_utc": "2026-12-30 04:44:26 UTC"
+      "timestamp_utc": "2026-12-31 23:05:17 UTC"
     },
     {
       "id": "individual-participant-data-ipd",
-      "epoch": 3829,
+      "epoch": 3839,
       "title_tr": "Bireysel Hasta Verisi (IPD) Meta-Analizi & Alt-Grup Etkileşim Modeli",
       "desc_tr": "PRISMA-IPD uyumlu tek ve iki aşamalı Bireysel Hasta Verisi meta-analizi ve karma etkili alt-grup etkileşim modellemesi",
       "desc_en": "PRISMA-IPD compliant one-stage and two-stage Individual Participant Data meta-analysis with mixed-effects treatment-by-covariate interaction modeling.",
       "agent_owner": "Agent-Biostat (Masa 3)",
-      "sha256": "2f35818189f03508de5fec76a3996bc9aca7970b3b90d876632060828f83972a",
+      "sha256": "82e057c2e8c9a97e484310a5962702b31f728a22c549b5a36176206994c402fb",
       "installed_path": "skills/individual-participant-data-ipd/SKILL.md",
-      "timestamp_utc": "2026-12-30 04:44:28 UTC"
+      "timestamp_utc": "2026-12-31 23:05:19 UTC"
     },
     {
       "id": "propensity-score-causal-matching",
@@ -128,7 +128,7 @@
     }
   ],
   "recent_website_improvements": [
-    "Epoch #3837: Yeni otonom beceri `multisilicon-simd-autotuner` (Çatı-Çizgisi (Roofline) Güdümlü ARM64 NEON & AVX2 SIMD Otomatik İyileştirici) sentezlendi ve doğrulandı.",
+    "Epoch #3839: Yeni otonom beceri `individual-participant-data-ipd` (Bireysel Hasta Verisi (IPD) Meta-Analizi & Alt-Grup Etkileşim Modeli) sentezlendi ve doğrulandı.",
     "Aktif toplam beceri kapasitesi 45 beceriye yükseltildi.",
     "8 Ajanlı 3D Ofis telemetri önbelleği, Lyapunov sıfır-sapma (V_{k+1} < V_k) ve PRISMA 2020 kanıt indeksleri güncellendi."
   ],
